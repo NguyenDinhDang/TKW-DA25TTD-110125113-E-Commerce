@@ -18,7 +18,7 @@ const useClickOutside = <T extends HTMLElement = HTMLElement>(
 
     document.addEventListener('mousedown', listener);
     document.addEventListener('touchstart', listener);
-
+    // lắng nghe sự kiện rê chuột
     return () => {
       document.removeEventListener('mousedown', listener);
       document.removeEventListener('touchstart', listener);
